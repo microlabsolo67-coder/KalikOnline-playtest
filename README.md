@@ -1,2 +1,5 @@
-# KalikOnline-playtest
-Windows playtest builds for Kalik Online. Source stays private.
+# Kalik Online — playtest builds
+
+Windows-сборки для закрытого плейтеста. Исходники сюда не кладутся.
+
+Друг ставит лаунчер один раз и дальше открывает `KalikLauncher.cmd`. Лаунчер сам качает последний релиз.
